@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Orienta Strategies | B2B video and marketing strategy</title>
-<meta name="description" content="B2B video editing, content and go-to-market strategy for small and mid-sized companies. Webinars, trainings, product how-tos and reels that bring in leads. Founder-led by Marlon Escobar.">
+<meta name="description" content="B2B video and content for established manufacturers, distributors and industrial suppliers. Webinars, slides and videos turned into content that brings in leads. Founder-led by Marlon Escobar.">
 <meta property="og:title" content="Orienta Strategies | B2B video and marketing strategy">
-<meta property="og:description" content="B2B video services that turn webinars, trainings and product demos into leads.">
+<meta property="og:description" content="Your best sales content is stuck where your buyers will never find it. Orienta gets it in front of them.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.orientastrategies.com/">
 <meta property="og:image" content="https://www.orientastrategies.com/assets/og-image.png">
@@ -20,150 +20,170 @@
 <!-- Analytics: paste the Cloudflare Web Analytics snippet (or GA4 tag) here -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
 <style>
-  /* Palette: golden-ratio method from main #5824B2 (hue 262).
-     Accent = hue + 137.5deg. Light/dark = saturation/brightness scaled by .618.
-     Use: tint page ~60%, main purple ~30% (hero, contact), dark for text/nav, gold ~10% (buttons). */
   :root{
     --main:#5824B2;
     --accent:#F2B030;
+    --accent-2:#F6C45E;
     --light:#A78FCF;
     --dark:#220E44;
     --tint:#F3EFFA;
+    --lilac:#E6DDF5;
     --text:#220E44;
+    --body-text:#4A3D66;
     --muted:#5B4D78;
     --rule:#D9CFEC;
-    --max:1180px;
+    --max:1160px;
     --display:'Big Shoulders Display',Impact,'Arial Narrow',sans-serif;
     --body:'IBM Plex Sans',system-ui,-apple-system,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  body{background:var(--tint);color:var(--text);font-family:var(--body);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  img{max-width:100%;display:block}
+  body{background:#fff;color:var(--text);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--main)}
+  a:hover{color:var(--dark)}
+  img,video{max-width:100%;display:block}
   :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+  h1,h2,h3{font-family:var(--display);letter-spacing:.01em}
+  h2{font-weight:800;font-size:clamp(34px,4.2vw,52px);line-height:1.02}
+  .sub{color:var(--body-text);margin-top:10px;max-width:60ch}
 
   /* Buttons */
-  .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;border-radius:6px;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:14px 24px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}
   .btn-signal{background:var(--accent);color:var(--dark)}
-  .btn-signal:hover{background:#F6C45E}
-  .btn-line{border:1.5px solid rgba(255,255,255,.7);color:#fff}
-  .btn-line:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+  .btn-signal:hover{background:var(--accent-2);color:var(--dark)}
+  .btn-outline{background:#fff;border:1.5px solid var(--main);color:var(--main)}
+  .btn-outline:hover{background:var(--tint);color:var(--main)}
 
   /* Nav */
-  header{position:sticky;top:0;z-index:20;background:var(--dark);color:#fff}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.02em}
-  .brand img{width:32px;height:32px}
-  .nav-links{display:flex;align-items:center;gap:26px}
-  .nav-links a{text-decoration:none;color:var(--light);font-size:15px}
-  .nav-links a:hover{color:#fff}
-  .nav-links .btn,.nav-links .btn:hover{padding:9px 16px;font-size:14px;color:var(--dark)}
+  header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--rule)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-family:'Space Grotesk',var(--body);font-weight:700;font-size:19px;letter-spacing:.02em}
+  .brand:hover{color:var(--text)}
+  .brand img{width:34px;height:34px}
+  .nav-links{display:flex;align-items:center;gap:24px;font-size:15px;font-weight:500}
+  .nav-links a:not(.btn){color:var(--body-text);text-decoration:none}
+  .nav-links a:not(.btn):hover{color:var(--main)}
+  .nav-links .btn{padding:10px 18px;font-size:15px}
 
-  /* Hero: main purple */
-  .hero{background:var(--main);color:#fff;padding:56px 0 64px}
-  h1{font-family:var(--display);font-weight:800;font-size:clamp(50px,6.6vw,96px);line-height:.94;letter-spacing:-.005em;max-width:1060px;text-wrap:balance}
-  .lead{margin-top:22px;font-size:21px;line-height:1.5;color:#E6DDF5;max-width:34ch}
-  .hero-foot{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+  /* Hero */
+  .hero{background:var(--tint);border-bottom:1px solid var(--rule)}
+  .hero .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:72px;padding-bottom:64px}
+  .hero-copy{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+  .eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--main)}
+  h1{font-weight:800;font-size:clamp(46px,6vw,78px);line-height:.96;letter-spacing:-.005em;text-wrap:balance}
+  .hl{background-image:linear-gradient(var(--accent-2),var(--accent-2));background-repeat:no-repeat;background-position:0 100%;background-size:0% .3em;animation:hl-sweep .7s cubic-bezier(.2,.7,.2,1) 2s forwards}
+  @keyframes hl-sweep{to{background-size:100% .3em}}
+  @media (prefers-reduced-motion:reduce){.hl{animation:none;background-size:100% .3em}}
+  .lead{font-size:20px;color:var(--body-text)}
   .cta-row{display:flex;flex-wrap:wrap;gap:12px}
-  .proof{font-size:15px;color:#E6DDF5;max-width:30ch;line-height:1.4}
-  .proof strong{color:#fff;font-weight:600;display:block}
+  .founder{font-size:15px;color:var(--muted)}
+  .hero-media{flex:1 1 420px;min-width:0}
+  .loop{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:var(--dark)}
 
-  /* Work: right under the hero, on the light tint */
-  .work{padding:48px 0 96px}
-  .work-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:24px}
-  .work-head h2{font-family:var(--display);font-weight:700;font-size:34px;letter-spacing:.01em}
-  .work-head a{color:var(--main);font-size:15px;font-weight:500;text-decoration:none}
-  .work-head a:hover{text-decoration:underline}
-  .work-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:28px}
-  .work-item.feature{grid-row:1 / span 2}
-  .work-item h3{font-family:var(--display);font-weight:700;font-size:24px;letter-spacing:.01em;margin:14px 0 4px}
-  .work-item p{color:var(--muted);font-size:16px;max-width:44ch}
-  .work-item.feature h3{font-size:30px}
-  .yt{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:4px;overflow:hidden;background:var(--dark);cursor:pointer;padding:0}
+  /* Work */
+  .work{padding:56px 0 80px}
+  .work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:32px}
+  .card{border:1px solid var(--rule);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+  .card-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px}
+  .card h3{font-size:27px;font-weight:700}
+  .card p{font-size:15px;color:var(--body-text)}
+  .yt{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;overflow:hidden;background:var(--dark);cursor:pointer;padding:0}
   .yt img{width:100%;height:100%;object-fit:cover}
-  .yt .play{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 12px;border-radius:4px;background:var(--accent);color:var(--dark);font:600 14px/1 var(--body)}
-  .yt .play svg{width:12px;height:12px;fill:currentColor}
-  .yt:hover .play{background:#F6C45E}
+  .yt .play{position:absolute;left:14px;bottom:14px;width:44px;height:44px;border-radius:999px;background:var(--accent);display:flex;align-items:center;justify-content:center}
+  .yt .play svg{width:16px;height:16px;fill:var(--dark)}
+  .yt:hover .play{background:var(--accent-2)}
   .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .more{display:inline-block;margin-top:24px;font-weight:600}
 
-  /* Positioning band: dark */
-  .band{background:var(--dark);color:#fff;padding:88px 0}
-  .band p{font-family:var(--display);font-weight:700;font-size:clamp(34px,4.6vw,60px);line-height:1.02;max-width:20ch}
-  .band p + p{margin-top:18px;color:var(--light)}
+  .anim{margin-top:24px;background:var(--dark);border-radius:14px;overflow:hidden;display:flex;flex-wrap:wrap;align-items:stretch}
+  .anim-media{flex:1 1 520px;min-width:0}
+  .anim-media video{width:100%;height:100%;min-height:300px;object-fit:cover;aspect-ratio:16/9}
+  .anim-copy{flex:1 1 320px;min-width:0;padding:32px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+  .tag{align-self:flex-start;background:var(--accent);color:var(--dark);padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  .anim-copy h3{font-size:34px;line-height:1.05;color:#fff}
+  .anim-copy p{color:var(--lilac)}
 
-  /* Sections on the tint */
-  .section{padding:96px 0}
-  .section + .section{border-top:1px solid var(--rule)}
-  h2.big{font-family:var(--display);font-weight:800;font-size:clamp(40px,5vw,68px);line-height:.98;max-width:18ch;margin-bottom:48px}
+  /* Packages */
+  .packages{background:var(--tint);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:80px 0}
+  .pkg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin-top:32px}
+  .pkg{position:relative;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:12px}
+  .pkg.featured{border:2px solid var(--main)}
+  .badge{position:absolute;top:-12px;left:24px;background:var(--accent);color:var(--dark);padding:2px 10px;border-radius:999px;font-size:12px;line-height:1.6;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  .pkg h3{font-size:28px;font-weight:700}
+  .price{font-family:var(--display);font-size:26px;font-weight:800;color:var(--main)}
+  .pkg p{font-size:15px;color:var(--body-text)}
+  .pkg .ask{margin-top:auto;padding-top:6px;font-size:15px;font-weight:600}
 
-  .services{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--dark)}
-  .service{padding:28px 28px 8px 0}
-  .service + .service{padding-left:28px;border-left:1px solid var(--rule)}
-  .service h3{font-family:var(--display);font-weight:700;font-size:30px;margin-bottom:10px}
-  .service p{color:var(--muted);font-size:17px}
-  .service .price{margin-top:16px;color:var(--main);font-weight:600;font-size:16px}
-  .terms{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;max-width:900px}
-  .terms p{color:var(--muted);font-size:16px}
-  .terms strong{color:var(--text);font-weight:600}
+  /* Why */
+  .why{padding:80px 0}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px;margin-top:32px}
+  .why-item{display:flex;flex-direction:column;gap:6px}
+  .why-item::before{content:"";display:block;width:28px;height:4px;border-radius:2px;background:var(--accent);margin-bottom:4px}
+  .why-item h3{font-size:25px;font-weight:700}
+  .why-item p{font-size:16px;color:var(--body-text)}
 
-  .about{display:grid;grid-template-columns:.75fr 1.25fr;gap:64px;align-items:start}
-  .portrait{aspect-ratio:4/5;border-radius:4px;background:var(--dark);display:grid;place-items:center;overflow:hidden}
-  .portrait .mark{width:46%}
-  .portrait .photo{width:100%;height:100%;object-fit:cover}
-  .about h2{font-family:var(--display);font-weight:800;font-size:clamp(40px,5vw,64px);line-height:1}
-  .about p{color:var(--muted);margin-top:20px;max-width:60ch}
-  .facts{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:6px 20px;font-size:16px;max-width:560px}
-  .facts dt{color:var(--muted)}
-  .facts dd{color:var(--text)}
+  /* Process */
+  .process{background:var(--dark);color:#fff;padding:72px 0}
+  .process h2{color:#fff}
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:28px;counter-reset:s}
+  .steps li{counter-increment:s;display:flex;flex-direction:column;gap:6px}
+  .steps li::before{content:"0" counter(s);font-family:var(--display);font-weight:800;font-size:40px;line-height:1;color:var(--accent)}
+  .steps strong{font-size:18px}
+  .steps span{font-size:15px;color:var(--rule)}
 
-  .steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:s}
-  .steps li{counter-increment:s;border-top:2px solid var(--dark);padding-top:16px}
-  .steps li::before{content:counter(s);display:block;font-family:var(--display);font-weight:800;font-size:44px;line-height:1;color:var(--main);margin-bottom:10px}
-  .steps h3{font-size:18px;font-weight:600;margin-bottom:6px}
-  .steps p{color:var(--muted);font-size:16px}
-  .steps a{color:var(--main)}
+  /* FAQ */
+  .faq{max-width:860px;margin:0 auto;padding:80px 32px}
+  .faq h2{margin-bottom:16px}
+  .q{border-top:1px solid var(--rule);padding:20px 0}
+  .q:last-child{border-bottom:1px solid var(--rule)}
+  .q h3{font-size:24px;font-weight:700;margin-bottom:6px}
+  .q p{color:var(--body-text)}
 
-  /* Contact: main purple again, closing the page */
-  .contact{background:var(--main);color:#fff;padding:104px 0}
-  .contact h2{font-family:var(--display);font-weight:800;font-size:clamp(48px,7vw,96px);line-height:.94;max-width:14ch}
-  .contact p{margin-top:24px;color:#E6DDF5;max-width:46ch}
-  .contact .cta-row{margin-top:32px}
-  .contact .email{display:inline-block;margin-top:22px;color:#fff;font-size:17px}
+  /* Background */
+  .bg{background:var(--lilac)}
+  .bg .wrap{padding-top:44px;padding-bottom:44px;display:flex;flex-direction:column;gap:22px}
+  .bg-label{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+  .stat b{display:block;font-family:var(--display);font-size:56px;line-height:1;font-weight:800;color:var(--main)}
+  .stat span{color:var(--body-text)}
+  details{background:#fff;border:1px solid var(--rule);border-radius:14px}
+  summary{list-style:none;cursor:pointer;min-height:44px;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600}
+  summary::-webkit-details-marker{display:none}
+  summary svg{flex:none;transition:transform .2s}
+  details[open] summary svg{transform:rotate(180deg)}
+  .bg-body{padding:4px 22px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px 40px}
+  .bg-body h3{font-size:24px;font-weight:700}
+  .bg-body .meta{font-size:14px;color:var(--muted);margin:4px 0 6px}
+  .bg-body ul{padding-left:18px;font-size:15px;color:var(--body-text);display:flex;flex-direction:column;gap:4px}
+  .bg-body p{font-size:15px;color:var(--body-text);margin-top:6px}
 
-  footer{background:var(--dark);padding:28px 0;color:var(--light);font-size:14px}
-  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  /* Contact */
+  .contact{background:var(--main);color:#fff}
+  .contact .wrap{padding-top:80px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+  .contact-copy{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:12px}
+  .contact h2{color:#fff;font-size:clamp(34px,4.4vw,54px)}
+  .contact p{color:var(--tint);font-size:18px}
+  .contact-actions{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+  .contact-actions .email{color:#fff}
+
+  footer{background:var(--dark);color:var(--rule);font-size:14px}
+  .foot{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding-top:28px;padding-bottom:28px}
   .foot nav{display:flex;gap:20px}
-  .foot a{text-decoration:none}
-  .foot a:hover{color:#fff;text-decoration:underline}
+  .foot a{color:var(--rule)}
+  .foot a:hover{color:#fff}
 
   @media (max-width:900px){
-    .work-grid{grid-template-columns:1fr}
-    .work-item.feature{grid-row:auto}
-    .services{grid-template-columns:1fr}
-    .service,.service + .service{padding:24px 0;border-left:0}
-    .service + .service{border-top:1px solid var(--rule)}
-    .terms{grid-template-columns:1fr}
-    .about{grid-template-columns:1fr;gap:36px}
-    .portrait{max-width:220px}
-    .steps{grid-template-columns:1fr 1fr}
     .nav-links a:not(.btn){display:none}
-    .section,.band,.contact{padding:72px 0}
-    .hero{padding:48px 0 48px}
   }
   @media (max-width:520px){
-    body{font-size:17px}
-    .wrap{padding:0 20px}
-    .steps{grid-template-columns:1fr}
-    .brand{font-size:19px}
-    .nav .long{display:none}
-    .lead{font-size:19px}
+    .wrap,.faq{padding-left:20px;padding-right:20px}
+    .hero .wrap{padding-top:48px;padding-bottom:48px}
+    .lead{font-size:18px}
   }
-  @media (min-width:521px){.nav .short{display:none}}
 </style>
 </head>
 <body>
@@ -176,143 +196,205 @@
     </a>
     <nav class="nav-links" aria-label="Main">
       <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#process">Process</a>
-      <a class="btn btn-signal" href="https://docs.google.com/forms/d/e/1FAIpQLSdrBdp5-t4-uo4VtfQyAwB90QdLvYhd18safuoUjsuHDasFnw/viewform" target="_blank" rel="noopener"><span class="long">Start a project</span><span class="short">Contact</span></a>
+      <a href="#packages">Packages</a>
+      <a href="#why">Why Orienta</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-signal" href="https://docs.google.com/forms/d/e/1FAIpQLSdrBdp5-t4-uo4VtfQyAwB90QdLvYhd18safuoUjsuHDasFnw/viewform" target="_blank" rel="noopener">Start a project</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
-  <div class="hero">
+  <section class="hero">
     <div class="wrap">
-      <h1>B2B video services that turn webinars, trainings, and product demos into leads.</h1>
-      <p class="lead">Connecting it to a marketing system that points everything in one direction.</p>
-      <div class="hero-foot">
+      <div class="hero-copy">
+        <p class="eyebrow">B2B video and content · Warren, NJ · English / Español</p>
+        <h1>Your best sales content is stuck where your buyers will <span class="hl">never find it.</span></h1>
+        <p class="lead">I take the webinars, slides and videos sitting in your shared drive and get them in front of buyers, with a plan for who each piece is for and where it goes. Built for established B2B and industrial companies.</p>
         <div class="cta-row">
           <a class="btn btn-signal" href="https://docs.google.com/forms/d/e/1FAIpQLSdrBdp5-t4-uo4VtfQyAwB90QdLvYhd18safuoUjsuHDasFnw/viewform" target="_blank" rel="noopener">Start a project</a>
-          <a class="btn btn-line" href="#work">Watch the work</a>
+          <a class="btn btn-outline" href="#work">Watch the work</a>
         </div>
-        <p class="proof"><strong>Marlon Escobar, founder</strong>Former Global Marketing Manager, Emerson Automation Solutions</p>
+        <p class="founder">Founder-led. You work with me, Marlon Escobar, not an account team.</p>
+      </div>
+      <div class="hero-media">
+        <video class="loop" autoplay muted loop playsinline preload="metadata" poster="assets/hero-loop-poster.jpg" aria-label="Highlights from Marlon's live-action B2B video work">
+          <source src="assets/hero-loop.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
-  </div>
+  </section>
 
   <section class="work" id="work" aria-labelledby="work-title">
     <div class="wrap">
-      <div class="work-head">
-        <h2 id="work-title">Recent edits</h2>
-        <a href="https://www.youtube.com/@OrientaStrategies" target="_blank" rel="noopener">More on YouTube</a>
-      </div>
+      <h2 id="work-title">Most editors don't know B2B. Most B2B marketers don't edit. I do both.</h2>
+      <p class="sub">Recent work on YouTube, edited from real footage.</p>
       <div class="work-grid">
-        <div class="work-item feature">
-          <button class="yt" data-id="EYpKXIKuNMY" aria-label="Play video: Product expert">
+        <article class="card">
+          <button class="yt" data-id="EYpKXIKuNMY" aria-label="Play video: Product expert walkthrough">
             <img src="https://i.ytimg.com/vi/EYpKXIKuNMY/hqdefault.jpg" alt="">
-            <span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Play</span>
+            <span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3 L13 8 L5 13 Z"/></svg></span>
           </button>
-          <h3>Product expert</h3>
-          <p>A product expert walks through the product on camera, cut into a tight, shareable reel.</p>
-        </div>
-        <div class="work-item">
+          <div class="card-body">
+            <h3>Product expert walkthrough</h3>
+            <p><strong>Problem:</strong> a long on-camera product demo nobody would finish.</p>
+            <p><strong>Solution:</strong> a short reel cut for LinkedIn and sales emails.</p>
+          </div>
+        </article>
+        <article class="card">
           <button class="yt" data-id="zhvNzjuciew" aria-label="Play video: Location highlight">
             <img src="https://i.ytimg.com/vi/zhvNzjuciew/hqdefault.jpg" alt="" loading="lazy">
-            <span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Play</span>
+            <span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3 L13 8 L5 13 Z"/></svg></span>
           </button>
-          <h3>Location highlight</h3>
-          <p>Live-action reel edited from on-location footage.</p>
-        </div>
-        <div class="work-item">
-          <button class="yt" data-id="45YpgOtj_hU" aria-label="Play video: On-site hosting">
+          <div class="card-body">
+            <h3>Location highlight</h3>
+            <p><strong>Problem:</strong> hours of on-location footage with no story.</p>
+            <p><strong>Solution:</strong> a live-action highlight reel.</p>
+          </div>
+        </article>
+        <article class="card">
+          <button class="yt" data-id="45YpgOtj_hU" aria-label="Play video: On-site hosted segment">
             <img src="https://i.ytimg.com/vi/45YpgOtj_hU/hqdefault.jpg" alt="" loading="lazy">
-            <span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Play</span>
+            <span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3 L13 8 L5 13 Z"/></svg></span>
           </button>
-          <h3>On-site hosting</h3>
-          <p>A hosted segment shot on site, edited to keep the pace up and the message clear.</p>
+          <div class="card-body">
+            <h3>On-site hosted segment</h3>
+            <p><strong>Problem:</strong> a host segment that ran long and lost pace.</p>
+            <p><strong>Solution:</strong> a tight edit with captions and channel versions.</p>
+          </div>
+        </article>
+      </div>
+      <a class="more" href="https://www.youtube.com/@OrientaStrategies" target="_blank" rel="noopener">More on YouTube →</a>
+
+      <div class="anim">
+        <div class="anim-media">
+          <video autoplay muted loop playsinline preload="metadata" poster="assets/animation-loop-poster.jpg" aria-label="Highlights from Marlon's product animation work">
+            <source src="assets/animation-loop.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="anim-copy">
+          <p class="tag">Animation</p>
+          <h3>For what you can't film</h3>
+          <p>Motion graphics and simple animation that show how a product works inside, or explain a process a camera can't reach.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="band">
+  <section class="packages" id="packages" aria-labelledby="packages-title">
     <div class="wrap">
-      <p>Most editors don't know B2B. Most B2B marketers don't edit.</p>
-      <p>Orienta does both.</p>
-    </div>
-  </div>
-
-  <section class="section" id="services" aria-labelledby="services-title">
-    <div class="wrap">
-      <h2 class="big" id="services-title">Production that pays now, strategy that keeps it paying.</h2>
-      <div class="services">
-        <div class="service">
-          <h3>Video editing</h3>
-          <p>Webinars, trainings, product how-tos and short-form reels. Tight cuts, captions, and versions for every channel.</p>
-          <p class="price">Webinar edits from $500</p>
+      <h2 id="packages-title">Packages</h2>
+      <p class="sub">One-off projects with a fixed price, agreed before work starts. No retainers, no agency markup.</p>
+      <div class="pkg-grid">
+        <div class="pkg featured">
+          <p class="badge">Best place to start</p>
+          <h3>Webinar edit</h3>
+          <p class="price">Entry-level pricing</p>
+          <p>Clean up the recording, add captions, and cut short clips for LinkedIn and your site. Priced to fit the length and what you need.</p>
+          <a class="ask" href="https://docs.google.com/forms/d/e/1FAIpQLSdrBdp5-t4-uo4VtfQyAwB90QdLvYhd18safuoUjsuHDasFnw/viewform" target="_blank" rel="noopener">Ask about this →</a>
         </div>
-        <div class="service">
-          <h3>Content and design</h3>
-          <p>Case studies, sales collateral and campaign assets that match your video and your message.</p>
+        <div class="pkg">
+          <h3>Short-form clip pack</h3>
+          <p class="price">Quoted per project</p>
+          <p>Reels and shorts from footage you already have (trainings, demos, trade shows, shop floor), plus motion graphics and simple animation.</p>
+          <a class="ask" href="https://docs.google.com/forms/d/e/1FAIpQLSdrBdp5-t4-uo4VtfQyAwB90QdLvYhd18safuoUjsuHDasFnw/viewform" target="_blank" rel="noopener">Ask about this →</a>
         </div>
-        <div class="service">
-          <h3>Go-to-market strategy</h3>
-          <p>Positioning, messaging and campaign plans so every piece of content works toward the same goal.</p>
+        <div class="pkg">
+          <h3>Content plan</h3>
+          <p class="price">Fixed quote</p>
+          <p>Positioning, messaging and a 90-day plan so every video and post points at the same goal.</p>
+          <a class="ask" href="https://docs.google.com/forms/d/e/1FAIpQLSdrBdp5-t4-uo4VtfQyAwB90QdLvYhd18safuoUjsuHDasFnw/viewform" target="_blank" rel="noopener">Ask about this →</a>
         </div>
-      </div>
-      <div class="terms">
-        <p><strong>Fixed-price quotes.</strong> Priced in line with industry rates, without the agency markup.</p>
-        <p><strong>Se habla español.</strong> Bilingual content for U.S. and Latin American audiences.</p>
       </div>
     </div>
   </section>
 
-  <section class="section" id="about" aria-labelledby="about-title">
-    <div class="wrap about">
-      <div class="portrait">
-        <!-- Headshot: add assets/headshot.jpg, then replace the mark below with
-             <img class="photo" src="assets/headshot.jpg" alt="Marlon Escobar"> -->
-        <img class="mark" src="assets/mark.svg" alt="">
-      </div>
-      <div>
-        <h2 id="about-title">Hi, I'm Marlon Escobar.</h2>
-        <p>As Global Marketing Manager at Emerson Automation Solutions, I led B2B content across multiple brands and three regions, North America, EMEA and APAC, all working toward one pipeline. I know what makes a buyer in a technical industry stop scrolling, and what makes sales actually use a piece.</p>
-        <p>Orienta Strategies brings that same level of work to small and mid-sized B2B teams. You work with me directly, with no account managers and no handoffs.</p>
-        <dl class="facts">
-          <dt>Markets</dt><dd>North America, EMEA, APAC</dd>
-          <dt>Tools</dt><dd>Salesforce Marketing Cloud, Google Analytics 4, DaVinci Resolve, AI-assisted workflows</dd>
-          <dt>Languages</dt><dd>English and Spanish</dd>
-        </dl>
+  <section class="why" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <h2 id="why-title">Why work with Orienta</h2>
+      <p class="sub">Big agencies are built for big budgets. Orienta is built for B2B teams that need good work without the overhead.</p>
+      <div class="why-grid">
+        <div class="why-item"><h3>Senior on every project</h3><p>The person you talk to is the person who edits and plans. No handoffs to a junior team.</p></div>
+        <div class="why-item"><h3>Fast answers</h3><p>A reply within one business day, and drafts on a schedule you agree to up front.</p></div>
+        <div class="why-item"><h3>Industrial know-how</h3><p>I know how engineers and plant buyers decide, so the edit keeps what matters to them.</p></div>
+        <div class="why-item"><h3>Built for established companies</h3><p>For long-running manufacturers and distributors with great products and a lean marketing team.</p></div>
+        <div class="why-item"><h3>Fixed prices</h3><p>You know the cost before work starts. Two rounds of revisions included.</p></div>
+        <div class="why-item"><h3>A free first look</h3><p>Send one recording you already have, and I'll tell you what it could become.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="process" aria-labelledby="process-title">
+  <section class="process" aria-labelledby="process-title">
     <div class="wrap">
-      <h2 class="big" id="process-title">Simple from the first message.</h2>
+      <h2 id="process-title">How it works</h2>
       <ol class="steps">
-        <li><h3>Tell me what you need</h3><p>Fill out a <a href="https://docs.google.com/forms/d/e/1FAIpQLSdrBdp5-t4-uo4VtfQyAwB90QdLvYhd18safuoUjsuHDasFnw/viewform" target="_blank" rel="noopener">short project form</a>.</p></li>
-        <li><h3>Quick call, clear quote</h3><p>30&ndash;60 minutes, then a fixed price and timeline.</p></li>
-        <li><h3>Draft, refine, deliver</h3><p>A draft, two revision rounds, final files.</p></li>
-        <li><h3>Build from there</h3><p>Turn one project into a system that keeps bringing in leads.</p></li>
+        <li><strong>Tell me about it</strong><span>A short form, about 3 minutes.</span></li>
+        <li><strong>Quick follow-up</strong><span>A fixed price and timeline, by email or a short call.</span></li>
+        <li><strong>Draft and revise</strong><span>Two rounds of changes, then final files.</span></li>
+        <li><strong>Put it to work</strong><span>A plan for where each piece goes to bring in leads.</span></li>
       </ol>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions</h2>
+    <div class="q"><h3>How fast is turnaround?</h3><p>Most webinar edits take 2–3 business days once I have everything I need.</p></div>
+    <div class="q"><h3>What do you need from me?</h3><p>Your recording or footage, a logo, and a few lines on who the video is for.</p></div>
+    <div class="q"><h3>Do you film on site?</h3><p>Editing is the core service and works fully remote. On-site filming in New Jersey is quoted per project.</p></div>
+    <div class="q"><h3>Who owns the final files?</h3><p>You do. You get the final videos and project files when the invoice is paid.</p></div>
+  </section>
+
+  <section class="bg" aria-label="Experience">
+    <div class="wrap">
+      <p class="bg-label">Where I learned this: 7 years at Emerson Automation Solutions, promoted twice</p>
+      <div class="stats">
+        <div class="stat"><b>7+</b><span>industrial brands supported with content</span></div>
+        <div class="stat"><b>3</b><span>regions: North America, EMEA, APAC</span></div>
+        <div class="stat"><b>20+</b><span>videos a year from an in-house studio I built, at no added cost</span></div>
+        <div class="stat"><b>100+</b><span>videos and about 15 webinars a year across the portfolio</span></div>
+      </div>
+      <details>
+        <summary><span>My background, in short</span><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8 L10 13 L15 8" fill="none" stroke="#5824B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="bg-body">
+          <div>
+            <h3>Emerson Automation Solutions</h3>
+            <p class="meta">2018 to 2025 · Content Marketing Specialist, then Global Marketing Supervisor, then Global Marketing Manager</p>
+            <ul>
+              <li>Led content and campaigns for 7+ industrial automation brands across North America, EMEA and APAC.</li>
+              <li>Wrote, shot and edited video myself: 100+ videos and about 15 webinars a year.</li>
+              <li>Built an in-house studio that added about 20 videos a year at no extra cost.</li>
+              <li>Produced panels and interviews at Hannover Messe and Pack Expo.</li>
+              <li>Cut approval time by 10 days and grew content reuse 30%. Owned a $500K content budget.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Skills and tools</h3>
+            <p>B2B content strategy, multi-brand campaigns, webinar and event programs, SME interviews.</p>
+            <p>Video: DaVinci Resolve, Premiere Pro, After Effects, Descript. Data: Salesforce, HubSpot, Google Analytics, Power BI.</p>
+            <p>Kean University, Communications. English and Spanish.</p>
+          </div>
+        </div>
+      </details>
     </div>
   </section>
 
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <h2 id="contact-title">Let's get your next video working harder.</h2>
-      <p>Fill out the short project form and I'll reply within one business day. Prefer email? That works too.</p>
-      <div class="cta-row">
-        <a class="btn btn-signal" href="https://docs.google.com/forms/d/e/1FAIpQLSdrBdp5-t4-uo4VtfQyAwB90QdLvYhd18safuoUjsuHDasFnw/viewform" target="_blank" rel="noopener">Start a project</a>
+      <div class="contact-copy">
+        <h2 id="contact-title">Have a recording sitting on a drive?</h2>
+        <p>Send it over. I'll tell you what it could become, free. Reply within one business day.</p>
       </div>
-      <a class="email" href="mailto:hello@orientastrategies.com">hello@orientastrategies.com</a>
+      <div class="contact-actions">
+        <a class="btn btn-signal" href="https://docs.google.com/forms/d/e/1FAIpQLSdrBdp5-t4-uo4VtfQyAwB90QdLvYhd18safuoUjsuHDasFnw/viewform" target="_blank" rel="noopener">Get a quote</a>
+        <a class="email" href="mailto:hello@orientastrategies.com">hello@orientastrategies.com</a>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap foot">
-    <span>&copy; 2026 Orienta Strategies LLC, Warren, New Jersey</span>
+    <span>&copy; 2026 Orienta Strategies LLC · Warren, New Jersey</span>
     <nav aria-label="Social">
       <a href="https://www.linkedin.com/company/orienta-strategies" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://www.youtube.com/@OrientaStrategies" target="_blank" rel="noopener">YouTube</a>
@@ -332,6 +414,9 @@ document.querySelectorAll('.yt').forEach(function(b){
     b.replaceChildren(f);
   });
 });
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.querySelectorAll('video[autoplay]').forEach(function(v){v.removeAttribute('autoplay');v.pause();});
+}
 </script>
 </body>
 </html>
